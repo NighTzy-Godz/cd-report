@@ -1,0 +1,4 @@
+{"name":"crimson-noir","private":true,"type":"module","engines":{"node":">=20"},
+"scripts":{"dev":"vite","build":"tsc --noEmit && vite build","preview":"vite preview"},
+"dependencies":{"@fontsource/bebas-neue":"^5","@fontsource/inter":"^5","@fontsource/jetbrains-mono":"^5","gsap":"^3.12","lucide-react":"^0.460.0","react":"^18.3.1","react-dom":"^18.3.1","recharts":"^2.13"},
+"devDependencies":{"@tailwindcss/vite":"^4","tailwindcss":"^4","@vitejs/plugin-react":"^4","vite":"^6","typescript":"^5.6","@types/react":"^18.3","@types/react-dom":"^18.3"}}
