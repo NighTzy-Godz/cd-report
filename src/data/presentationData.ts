@@ -49,7 +49,7 @@ const presentationData: PresentationData = {
   "cover": {
     "department": "Computer Department",
     "title": "Bi-Yearly Accomplishment Report",
-    "image": ""
+    "image": "https://i.ibb.co/27PR24Yh/dept-pic.jpg"
   },
   "opening": {
     "title": "Server / Network Team Report",
@@ -152,7 +152,7 @@ const presentationData: PresentationData = {
         
         "status": "DONE",
         "date": "June 22, 2026",
-        "image": "",
+        "image": "https://i.ibb.co/JMZM9zd/DSC01730.jpg",
 
       },
       {
@@ -161,7 +161,7 @@ const presentationData: PresentationData = {
        
         "status": "DONE",
         "date": "December 2026",
-        "image": "",
+        "image": "https://i.ibb.co/LDJJyChC/batch2.jpg",
         
       },
       {
@@ -170,7 +170,7 @@ const presentationData: PresentationData = {
         "description": "Opening of the new Visitor Center",
         "status": "DONE",
         "date": "October 2, 2026",
-        "image": "",
+        "image": "https://cms-imgp.jw-cdn.org/img/p/702026193/univ/art/702026193_univ_cnt_01_xl.jpg",
       }
     ]
   },
