@@ -12,3 +12,6 @@ Needs Node 20+.
 - `base: './'` lets `dist/` run on GitHub Pages, Netlify, Vercel or an internal server. Serve it over HTTP, not by opening the file.
 - Lenis and ScrollTrigger are intentionally omitted: slides change one at a time, so there is no page scroll to control.
 - Small screens: scroll vertically within a slide, swipe sideways to change slides.
+
+
+let me test
